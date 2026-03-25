@@ -1,0 +1,13 @@
+package com.example.gamematch;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class GameMatchApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
